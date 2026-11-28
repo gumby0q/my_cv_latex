@@ -1,0 +1,256 @@
+% !TeX spellcheck = en_GB
+% !TeX program = pdflatex
+%
+% Tailored for: Triple-A --- Senior / Staff Backend Engineer, Payments Infrastructure (Rust)
+% Single page. Two-page variant kept in cv-2page.tex.
+%
+
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[british]{babel}
+\usepackage[left = 0mm, right = 0mm, top = 0mm, bottom = 0mm]{geometry}
+\usepackage[stretch = 25, shrink = 25, tracking=true, letterspace=30]{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{marvosym}
+
+\usepackage{enumitem}
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 1pt, itemsep = 1pt, leftmargin = 6mm}
+
+\usepackage{FiraSans}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Palette: cvblue = sidebar block, cvaccent = section headings and rules
+\definecolor{cvblue}{HTML}{2B2B2B}
+\definecolor{cvaccent}{HTML}{2B3A55}
+
+%%%%%%% USER COMMAND DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\dates}[1]{\hfill\mbox{\textbf{#1}}}
+\newcommand{\is}{\par\vskip.5ex plus .4ex}
+\newcommand{\smaller}[1]{{\small-\ #1}}
+\newcommand{\headleft}[1]{\vspace*{3ex}\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+\newcommand{\headright}[1]{\vspace*{2.5ex}\textsc{\Large\color{cvaccent}#1}\par%
+     \vspace*{-2ex}{\color{cvaccent}\hrulefill}\par}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[colorlinks = true, urlcolor = white, linkcolor = white]{hyperref}
+
+\begin{document}
+
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0pt}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column
+\colorbox{cvblue}{\begin{minipage}[t][5mm][t]{\textwidth}\null\hfill\null\end{minipage}}
+
+\vspace{-.2ex}
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax
+\begin{minipage}[t][293mm][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex}
+
+\Large Anatolii \textbf{\textsc{Storchak}} \normalsize
+
+\vspace*{0.5ex}
+{\small\textsc{Backend \& Systems Engineer}}
+
+\null\hfill\includegraphics[width=0.65\textwidth]{../my_photo.png}\hfill\null
+
+\vspace*{0.5ex}
+
+\headleft{Profile}
+Engineer with strong leadership qualities, clear vision and a results-oriented mindset. I can work effectively under pressure, adapt quickly to unexpected changes, and find solutions in critical situations.
+
+\headleft{Contact}
+\small
+{\small gumbygm0@gmail.com} \\[0.4ex]
+\phantom{x}
+\normalsize
+
+\end{minipage}%
+\kern0.09\textwidth\relax
+}
+\end{minipage}% Right column
+\hskip2.5em
+\begin{minipage}[t]{0.56\textwidth}
+\setlength{\parskip}{0.8ex}
+
+\vspace{2ex}
+
+\headright{Core Stack}
+
+{\small
+\textbf{Languages \& Runtimes:} Node.js / Javascript \textit{(primary)}, Golang, Python, Embedded C/C++, Rust \\[0.4ex]
+\textbf{Data \& Analytics:} ClickHouse event pipelines, PostgreSQL, MySQL, scientific Python data processing \\[0.4ex]
+\textbf{Messaging \& Protocols:} AWS SQS and SNS --- at-least-once delivery, retries, duplicates; design of custom system protocols over UDP, TCP, BLE and CAN \\[0.4ex]
+\textbf{Infrastructure \& Observability:} Docker, AWS, CI/CD, Prometheus, Grafana, Linux \\[0.4ex]
+\textbf{Frontend \& Graphics:} React with Zustand; Phaser, PixiJS, CreateJS, native Canvas
+}
+
+\headright{Strengths}
+
+\smaller{\textbf{Backend service ownership.} Designed, built and shipped backend services from problem definition through delivery.}
+
+\is
+\smaller{\textbf{Message-driven services.} Queue-based communication between services, and custom protocol design at device level.}
+
+\is
+\smaller{\textbf{Analytics event pipelines.} ClickHouse metrics pipeline for playable ads: event schema, ingestion services, and the aggregations behind the analytics.}
+
+
+\is
+\smaller{\textbf{Observability.} Prometheus metrics and Grafana dashboards on the services I maintain.}
+
+\is
+\smaller{\textbf{Engineering practice.} Built the CI/CD and development process; led a small team and mentored.}
+
+\is
+\smaller{\textbf{AI-assisted development.} AI coding agents across design, implementation and review; I stay responsible for the resulting architecture and code.}
+
+\headright{Selected Work}
+
+\textsc{Playable-ads metrics pipeline} \\
+\smaller{Metrics from playable ad units collected into ClickHouse: event schema, ingestion services in Node.js, and the aggregations behind the platform's analytics views.}
+
+\is
+\textsc{Rust queue worker} \\
+\smaller{A production microservice in Rust that pulls and pushes queue messages and parses binary data files, alongside internal tooling scripts.} \\
+\smaller{Introduced Rust to the codebase and owned the service end to end.}
+
+\is
+\textsc{Message-driven services on AWS} \\
+\smaller{Services communicating over SQS and SNS, designed around at-least-once delivery: retries, duplicates and out-of-order messages as normal operating conditions rather than edge cases.} \\
+\smaller{Prometheus and Grafana metrics and dashboards; Docker and CI/CD for delivery.}
+
+\is
+\textsc{Interactive advertising platform} \\
+\smaller{React and Node.js platform for modification and analytics of interactive advertising; owned the backend services and data flows.} \\
+\smaller{Established the development, integration and CI/CD release process for the whole interactive and gaming advertising department.}
+
+\end{minipage}
+
+\newpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  PAGE 2  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column
+\colorbox{cvblue}{\begin{minipage}[t][5mm][t]{\textwidth}\null\hfill\null\end{minipage}}
+
+\vspace{-.2ex}
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax
+\begin{minipage}[t][293mm][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex}
+
+\large Anatolii \textbf{\textsc{Storchak}} \normalsize
+
+\vspace*{0.3ex}
+{\small\textsc{Page 2}}
+
+\headleft{Languages}
+\textbf{English}~(Upper-Intermediate+) \\[0.5ex]
+\textbf{Ukrainian}~(native)
+
+\headleft{Certificates \& Courses}
+\textsc{Machine Learning} \\[0.3ex]
+\textit{Stanford University / Coursera} \\[0.3ex]
+Issued Jun 2022 \\[0.3ex]
+{\small Credential ID: \texttt{2LAD3QSM5YP2}}
+
+\headleft{Interests}
+\small
+Distributed systems \\[0.4ex]
+Robotics \\[0.4ex]
+Machine Learning \\[0.4ex]
+Electronic devices
+\normalsize
+
+\headleft{Contact}
+\small
+{\small gumbygm0@gmail.com}
+\normalsize
+
+\end{minipage}%
+\kern0.09\textwidth\relax
+}
+\end{minipage}% Right column
+\hskip2.5em
+\begin{minipage}[t]{0.56\textwidth}
+\setlength{\parskip}{0.8ex}
+
+\vspace{2ex}
+
+\headright{Experience}
+
+\textsc{UAV Systems Engineer} --- \textit{UAV Equipment \& Tools Projects.} \dates{2023--2026} \\
+\smaller{RnD and project management on safety-critical hardware/software systems under hard deadlines.} \\
+\smaller{Software development, CAD modelling and PCB design participation.}
+
+\is
+\textsc{Lead Software Engineer} at \textit{Liniad.} \dates{2020.12--2026} \\
+\smaller{Led the company platform for modification and analytics of interactive advertising (React, Node.js), owning backend services and data flows.} \\
+\smaller{Built the ClickHouse metrics pipeline collecting playable-ads telemetry.} \\
+\smaller{Established development and CI/CD processes for the interactive and gaming advertising department.} \\
+\smaller{Introduced Rust: a microservice that pulls and pushes queue messages and parses binary data files, plus internal tooling scripts.} \\
+\smaller{Built services communicating over AWS SQS and SNS, designed around at-least-once delivery, retries and duplicate messages.} \\
+\smaller{Instrumented services with Prometheus metrics and Grafana dashboards; Docker-based delivery.} \\
+\smaller{Technical direction and code review across the team; development of interactive advertising (HTML5 canvas, Javascript).}
+
+\is
+\textsc{Software Engineer} at \textit{Titanium Labs.} \dates{2018.08--2020.11} \\
+\smaller{Built web applications and the services behind them.} \\
+\smaller{Development of interactive game advertising (HTML5 canvas, Javascript).} \\
+\smaller{Led a small team, mentoring junior developers.}
+
+\is
+\textsc{Software Engineer} at \textit{TopLab --- IoT for startups.} \dates{2018.01--2018.08} \\
+\smaller{Embedded C/C++ for devices with inertial navigation systems (IMU) and Bluetooth LE --- constrained resources, no room for undefined behaviour.} \\
+\smaller{Development and reverse engineering of device communication protocols over CAN and RS485 buses.} \\
+\smaller{Creating Linux distributions for embedded systems using Yocto and Armbian build systems.}
+
+\is
+\textsc{Automotive Electrician.} \dates{2017.06--2018.01} \\
+\smaller{Diagnostics and repair of electrical systems of cars and buses.}
+
+\headright{Education}
+
+\textsc{PhD --- Doctor of Philosophy.} Metrology and Information-Measuring Technology. \\
+\textit{Cherkasy State Technological University.} \dates{2018--2025}
+
+\is
+\textsc{MSc --- Master of Science.} Instrumentation and Robotics. \\
+\textit{Cherkasy State Technological University.} \dates{2014--2018}
+
+\is
+\textsc{Associate Degree.} Diagnostics and Repair of Electrical Equipment of Automobiles and Tractors. \\
+\textit{Cherkasy Polytechnic College.} \dates{2010--2014}
+
+\headright{Additional Skills}
+
+\smaller{Data visualisation and statistical processing: MATLAB, Python (SciPy, Matplotlib, Keras, PyTorch).}
+
+\is
+\smaller{Game and graphics runtimes: Phaser, PixiJS, CreateJS and native Canvas.}
+
+\is
+\smaller{Reverse engineering of binary and wire protocols.}
+
+\is
+\smaller{Embedded Linux distributions with Yocto and Armbian build systems.}
+
+\is
+\smaller{CAD for 3D modelling, electrical schematics and PCB design.}
+
+
+\end{minipage}
+
+\end{document}
