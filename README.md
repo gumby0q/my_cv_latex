@@ -7,6 +7,7 @@ at the repo root; each `cv.tex` references it as `../my_photo.png`.
 | --- | --- |
 | `2026-05-general/` | General-purpose CV — English (`cv.tex`/`cv.pdf`) + Ukrainian PDF |
 | `2026-11-triple-a-backend/` | Tailored for Triple-A, Senior/Staff Backend Engineer — Payments Infrastructure (Rust). `job-description.md` kept alongside |
+| `2026-12-neros-embedded/` | Tailored for NEROS, Senior Embedded Engineer (primary) and UAV Systems Engineer (partial). `job-description.md` holds both postings plus coverage notes |
 
 ## Build
 
